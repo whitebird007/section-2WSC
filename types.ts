@@ -1,0 +1,24 @@
+export interface GeneratedAsset {
+  key: string;
+  url: string;
+  loading: boolean;
+  prompt: string;
+}
+
+export type AssetMap = Record<string, GeneratedAsset>;
+
+export enum AssetType {
+  BACKGROUND_MAIN = 'BACKGROUND_MAIN',
+  BG_FLAG_TEXTURE = 'BG_FLAG_TEXTURE',
+  ICON_ROCKET_BOX = 'ICON_ROCKET_BOX',
+  ICON_SHIELD_BOX = 'ICON_SHIELD_BOX',
+  ICON_CHART_BOX = 'ICON_CHART_BOX',
+  ICON_CLOCK_GOLD = 'ICON_CLOCK_GOLD',
+  ICON_DOC_GOLD = 'ICON_DOC_GOLD',
+  ICON_HANDSHAKE_GOLD = 'ICON_HANDSHAKE_GOLD',
+  ICON_ROCKET_FLYING = 'ICON_ROCKET_FLYING',
+  ICON_CHART_UP = 'ICON_CHART_UP',
+  ICON_HOURGLASS = 'ICON_HOURGLASS',
+  ICON_SHIELD_2_3 = 'ICON_SHIELD_2_3',
+  BG_CARD_TEXTURE = 'BG_CARD_TEXTURE',
+}
